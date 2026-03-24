@@ -1,0 +1,32 @@
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>test</title>
+		<style>
+		.mystyle {
+			color: #C80000; background-color: yellow
+		}
+		</style>
+	</head>
+
+	<body>
+		<h1 class="mystyle">
+			<a href="/">
+				<img src = "https://www.w3.org/assets/logos/w3c-2025/svg/w3c.svg" width = "90" height="53"/>
+			</a> 
+			<br>
+			W3C > World Wide Web Consortium(월드 와이드 웹)
+				<p style="color: black; background-color: white; margin-top: 50px; padding-left: 30px; padding-top: 30px; padding-bottom: 30px; padding-right: 30px;"> 웹 프로그래밍 기초와 이해 
+				<br>신준상
+				</p>
+			HTML &gt; HyperText Markup Language&#191;
+			<br>
+		</test> 이걸 보여줘봐!!! 를 표시해보시오
+		<br> (정답):             &lt;/test&gt;
+		<br> (정답):             &lt;abc&gt; &lt;/abc&gt;
+		<br> 신 준 상
+		<br> &copy;
+		</h1>
+		
+	</body>
+</html>
