@@ -17,14 +17,14 @@
 			<br>
 			W3C > World Wide Web Consortium(월드 와이드 웹)
 				<p style="color: black; background-color: white; margin-top: 50px; padding-left: 30px; padding-top: 30px; padding-bottom: 30px; padding-right: 30px;"> 웹 프로그래밍 기초와 이해 
-				<br>신준상
+				<br>김 윤 서
 				</p>
 			HTML &gt; HyperText Markup Language&#191;
 			<br>
 		</test> 이걸 보여줘봐!!! 를 표시해보시오
 		<br> (정답):             &lt;/test&gt;
 		<br> (정답):             &lt;abc&gt; &lt;/abc&gt;
-		<br> 신 준 상
+		<br> 김 윤 서
 		<br> &copy;
 		</h1>
 		
